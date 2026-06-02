@@ -1,0 +1,21 @@
+# makes sure the app is run using the correct version of nodejs
+FROM node:20
+
+LABEL key="tech603-steven-app" 
+
+# tells docker where to run the commands in the container
+WORKDIR /usr/src/app
+
+# copies the app folder into the working directory
+COPY app /usr/src/app
+
+# copy app folder to default location on container
+COPY app/package*.json ./
+
+# installs dependencies
+RUN npm install
+
+EXPOSE 3000
+
+# runs index.js to run the app
+CMD [ "node", "index.js" ]
