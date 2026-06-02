@@ -31,7 +31,7 @@
 
 1. Start a container e.g. `docker run --name [name] -d -p 80:80 nginx`
    * run `docker ps`
-   * ![docker output](../Images/docker-ps.PNG)
+   * ![docker output](Images/docker-ps.PNG)
    * the output should resemble this
 2. Run `docker rm [name]`
    * should get: 
@@ -49,7 +49,7 @@
 6. cd into `/usr/share/nginx/html` and nano int index.html
 7. change the text on the page
 8. check the nginx homepage
-![alt-homepage](../Images/nginx-alt-homepage.PNG)
+![alt-homepage](Images/nginx-alt-homepage.PNG)
 
 ## Task 5: Run a different container on a different port
 
@@ -62,7 +62,7 @@
    * e.g. `docker run --name nginx-257 -d -p 90:80 daraymonsta/nginx-257:dreamteam`
 5. then go to http://localhost:[port] (in this case 90)
 6. check the webpage
-![nginx-dream](../Images/nginx-dream.PNG)
+![nginx-dream](Images/nginx-dream.PNG)
 
 ## Task 6: Push host-custom-static-webpage container image to Docker Hub 
 
@@ -77,7 +77,7 @@
 5. run `docker run --name nginx-257 -d -p 80:80 [username]/[name]`
    * this runs the image from the container
 6. check the webpage to see if it works
-![my-nginx-image](../Images/my-nginx.PNG)
+![my-nginx-image](Images/my-nginx.PNG)
 
 ## Task 7: Automate docker image creation using a Dockerfile
 
@@ -89,7 +89,7 @@
    * [name] is the name of the image you made before
 4. run the image on port 80 using the smae command as before
 5. check the webpage to see if your html page is being displayed
-![custom-image-from-dockerfile](../Images/custom-html.PNG)
+![custom-image-from-dockerfile](Images/custom-html.PNG)
 
 # Day 2
 
@@ -102,7 +102,7 @@
    * this builds the image from the dockerfile
 3. run `docker run --name sparta-app -d -p 3000:3000 sparta-app:latest`
    * this runs the app on port 3000
-![sparta-app](../Images/sparta-app.PNG)
+![sparta-app](Images/sparta-app.PNG)
 
 ## Task 2: Research Docker Compose
 
@@ -136,4 +136,4 @@
    * this runs the docker compose file starting both the app and db
 4. go to the webpage to see if it worked
 5. if it worked run `docker exec -it app node seeds/seed.js` to seed the database
-![2-tier](../Images/2-tier-sparta-app.PNG)
+![2-tier](Images/2-tier-sparta-app.PNG)
